@@ -2,7 +2,7 @@ Welcome to the RTM-GWAS wiki!
 
 # INSTALL
 
-RTM-GWAS runs on Linux, Microsoft Windows and Mac OS X. The pre-built binaries and sample data can be directly downloaded from [https://github.com/njau-sri/rtm-gwas/releases](https://github.com/njau-sri/rtm-gwas/releases). Please see the Shell script file `build.sh` in the source root directory for more information about building RTM-GWAS from source code.
+RTM-GWAS runs on Linux, Microsoft Windows and Mac OS X. The pre-built binaries and sample data can be directly downloaded from <https://github.com/njau-sri/rtm-gwas/releases>. Please see the Shell script file `build.sh` in the source root directory for more information about building RTM-GWAS from source code.
 
 # RUN
 
