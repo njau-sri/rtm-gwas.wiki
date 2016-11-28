@@ -1,5 +1,12 @@
 # SNPLDB CONSTRUCTION
 
+### Graphical User Interface
+
+* Click `SNPLDB...` item in `Analysis` menu
+* Specify genotype data file in `Data` section, and the predefined block file if available
+* Adjust parameters in `Options` section
+* Click `OK` button
+
 ### Command Line
 
     rtm-gwas ldb [options]
@@ -32,6 +39,11 @@
 
 # EIGENANALYSIS OF GSC MATRIX
 
+### Graphical User Interface
+
+
+### Command Line
+
     rtm-gwas gsc [options]
 
     Options
@@ -45,9 +57,11 @@
     --top    <10>
           Number of eigenvectors to be extracted
 
-### Command Line
+
 
 # ASSOCIATION ANALYSIS
+
+### Graphical User Interface
 
 ### Command Line
 
