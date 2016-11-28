@@ -11,14 +11,14 @@
 * Click `OK` to start computing
 * The output SNPLDB marker genotype data will be save to user home folder by default
 
-# Eigenanalysis of SNPLDB GSC matrix
+# Eigenanalysis of the SNPLDB GSC matrix
 
 * In `Analysis` menu, click `Eigen GSC...` item
 * Specify VCF file format, click `Browse...` button to choose `appldb_*.vcf`
 * Click `OK` to start computing
 * The output GSC matrix and eigenvector file will be save to user home folder by default
 
-# Association mapping using the RTM-GWAS method
+# Association mapping using RTM-GWAS
 
 * In `Analysis` menu, click `Association...` item
 * Specify VCF file format, click `Browse...` button to choose `appldb_*.vcf`
