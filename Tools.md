@@ -12,6 +12,12 @@ This function provides VCF/PED/HapMap format conversion with basic data filterin
 
 ### Command Line
 
+    rtm-gwas data [options]
+
+    Options
+
+    
+
 # GENOTYPE DATA SUMMARY
 
 ### Graphic User Interface
