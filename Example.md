@@ -1,4 +1,4 @@
-# Data parparation
+# Data preparation
 
 * Download `sample_data.zip`, unzip to get the genotype and phenotype data file
 * Genotype data file in HapMap format, `sample_genotype.hmp.txt`
