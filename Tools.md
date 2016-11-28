@@ -28,3 +28,13 @@ This function provides VCF/PED/HapMap format conversion with basic data filterin
 * Click `OK`
 
 ### Command Line
+
+    rtm-gwas sum [options]
+
+    Options
+
+    --vcf/--hmp/--ped    <>
+          Specify VCF/HapMap filename and PED/MAP filename prefix
+
+    --out    <appldb>
+          Output VCF filename prefix
