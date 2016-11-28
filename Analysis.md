@@ -15,7 +15,11 @@
 
 # EIGENANALYSIS OF GSC MATRIX
 
-    rtm-gwas gsc
+    rtm-gwas gsc [options]
+    Options
+    --vcf/--hmp/--ped/    Specify VCF/HapMap filename and PED/MAP filename prefix
+    --out                 Output filename prefix
+    --top                 Number of eigenvectors to be extracted
 
 ### Command Line
 
