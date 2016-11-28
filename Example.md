@@ -1,10 +1,10 @@
-# Data
+# Data parparation
 
 * Download `sample_data.zip`, unzip to get the genotype and phenotype data file
 * Genotype data file in HapMap format, `sample_genotype.hmp.txt`
 * Phenotype data file, `sample_phenotype.txt`
 
-# SNPLDB
+# SNPLDB marker construction
 
 * In `Analysis` menu, click `SNPLDB...` item
 * Specify HapMap file format, click `Browse...` button to choose `sample_genotype.hmp.txt`
