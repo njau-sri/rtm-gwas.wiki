@@ -41,6 +41,10 @@
 
 ### Graphical User Interface
 
+* Click `Eigen GSC...` item in `Analysis` menu
+* Specify genotype data file in `Data` section
+* Adjust the number of eigenvectors in `Options` section
+* Click `OK` button
 
 ### Command Line
 
@@ -62,6 +66,11 @@
 # ASSOCIATION ANALYSIS
 
 ### Graphical User Interface
+
+* Click `Association...` item in `Analysis` menu
+* Specify genotype/phenotype/covairate data file in `Data` section, kinship is also required for LMM
+* Adjust parameters in `Options` section, those parameters are only for the RTM-GWAS method
+* Click `OK` button
 
 ### Command Line
 
