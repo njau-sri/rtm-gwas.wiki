@@ -16,6 +16,29 @@ This function provides VCF/PED/HapMap format conversion with basic data filterin
 
     Options
 
+    --vcf/--hmp/--ped    <>
+          Specify VCF/HapMap filename and PED/MAP filename prefix
+
+    --out    <appdata>
+          Output filename prefix
+
+    --format    <vcf>
+          Output file format
+
+    --ind   <>
+          Individual list file
+
+    --loc   <>
+          Locus list file
+
+    --maf    <0>
+    --het    <1>
+    --mind   <1>
+    --mloc   <1>
+    --min-alleles    <0>
+    --max-alleles    <255>
+    --diploid
+    
     
 
 # GENOTYPE DATA SUMMARY
@@ -36,8 +59,8 @@ This function provides VCF/PED/HapMap format conversion with basic data filterin
     --vcf/--hmp/--ped    <>
           Specify VCF/HapMap filename and PED/MAP filename prefix
 
-    --out    <appldb>
-          Output VCF filename prefix
+    --out    <appsum>
+          Output filename prefix
 
     --allele
           Output allele level statistics
