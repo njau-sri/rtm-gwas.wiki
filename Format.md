@@ -27,3 +27,14 @@ A N\*N square matrix, such as kinship or SNPLDB genetic similarity coefficient m
 | N2 | 0.46 | 1 | 0.52 | 0.65 |
 | N3 | 0.43 | 0.52 | 1 | 0.51 |
 | N4 | 0.21 | 0.65 | 0.51 | 1 |
+
+# Block definition
+
+The predefined block file contains three columns, while each row defines a genomic block by specifying the chromosome, start and stop position.
+
+|  |  |  |
+|------|--------|--------|
+| chr1 | 284861 | 284867 |
+| chr1 | 510168 | 510203 |
+| chr2 | 157842 | 158440 |
+| chr2 | 273228 | 274160 |
