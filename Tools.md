@@ -38,3 +38,9 @@ This function provides VCF/PED/HapMap format conversion with basic data filterin
 
     --out    <appldb>
           Output VCF filename prefix
+
+    --allele
+          Output allele level statistics
+
+    --indiv
+          Output individual level statistics
