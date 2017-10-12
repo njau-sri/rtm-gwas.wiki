@@ -4,7 +4,7 @@ Welcome to the RTM-GWAS wiki!
 
 RTM-GWAS runs on Linux, Microsoft Windows and Mac OS X. The pre-built binaries and sample data can be directly downloaded from <https://github.com/njau-sri/rtm-gwas/releases>. Please see the script file `build.sh` for more information about building RTM-GWAS from source code.
 
-Update: In the new version, RTM-GWAS modules were seperated into different repositories. Now, this repository only contains the source codes of graphical user interface. Therefore, to build the RTM-GWAS software, each module should be built in advance, and then pack all executable binaries into one folder.
+Update: In the new version, RTM-GWAS modules were seperated into different repositories. Now, this repository contains only the source code of graphical user interface. Therefore, to build the RTM-GWAS software, each module should be built in advance, and then pack all executable binaries into one folder.
 
 - [snpldb](https://github.com/njau-sri/snpldb): the SNPLDB module for SNP linkage disequilibrium blocks construction
 
