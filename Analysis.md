@@ -8,34 +8,19 @@
 * Click `OK` button
 
 ### Command Line
-
-    rtm-gwas ldb [options]
-
-    Options
-
-    --vcf/--hmp/--ped    <>
-          Specify VCF/HapMap filename and PED/MAP filename prefix
-
-    --out    <appldb>
-          Output VCF filename prefix
-
-    --mhf    <0.01>
-          Minimum minor haplotype frequency for LD block
-
-    --maxlen    <200000>
-          Maximum length of LD block
-
-    --low/--high    <0.7> <0.98>
-          Low and high confidence interval for strong LD (Gabriel, et al. 2002)
-
-    --rec    <0.9>
-          Recombination high confidence interval for strong LD (Gabriel, et al. 2002)
-
-    --frac    <0.95>
-          Informative marker fraction for strong LD (Gabriel, et al. 2002)
-
-    --block    <>
-          Predefined block filename, each line with three column, chromosome, start and stop position
+```
+usage: snpldb [options]
+  --batch  <20000>          number of SNPs in a batch
+  --blk  <>                 predefined block file
+  --inform  <0.95>          minimum fraction of informative strong LD
+  --llim  <70>              lower limit CI for strong LD
+  --maf  <0.01>             minimum minor haplotype frequency
+  --maxlen  <200000>        maximum length of blocks
+  --out  <snpldb.out>       output file
+  --recomb  <90>            upper limit CI for strong recombination
+  --ulim  <98>              upper limit CI for string LD
+  --vcf  <>                 VCF file
+```
 
 # Eigenvectors of SNPLDB GSC matrix
 
@@ -48,20 +33,12 @@
 
 ### Command Line
 
-    rtm-gwas gsc [options]
-
-    Options
-
-    --vcf/--hmp/--ped    <>
-          Specify VCF/HapMap filename and PED/MAP filename prefix
-
-    --out    <appgsc>
-          Output filename prefix
-
-    --top    <10>
-          Number of eigenvectors to be extracted
-
-
+```
+usage: gsc [options]
+  --out  <gsc.out>          output file
+  --top  <10>               number of eigenvectors
+  --vcf  <>                 VCF file
+```
 
 # Association analysis
 
