@@ -1,6 +1,6 @@
 # Genotype data
 
-The widely used [VCF](https://vcftools.github.io/specs.html), [PLINK PED/MAP](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml) and [HapMap](https://www.ncbi.nlm.nih.gov/variation/news/NCBI_retiring_HapMap/) files are all supported.
+Genotype data must be in [VCF](https://vcftools.github.io/specs.html) file.
 
 # Phenotype data
 
@@ -16,17 +16,6 @@ The phenotype data file is a white-space (SPACE/TAB) delimited file. The first r
 # Covariate data
 
 The covairate data file uses exactly the same format as phenotype data.
-
-# Kinship data
-
-A N\*N square matrix, such as kinship or SNPLDB genetic similarity coefficient matrix for N individuals, is represented in N\*(N+1) table format without column header, while the first column describes individual identifiers. Missing data is not allowed.
-
-|  |  |  |  |  |
-|----|------|------|------|------|
-| N1 | 1 | 0.46 | 0.43 | 0.21 |
-| N2 | 0.46 | 1 | 0.52 | 0.65 |
-| N3 | 0.43 | 0.52 | 1 | 0.51 |
-| N4 | 0.21 | 0.65 | 0.51 | 1 |
 
 # Block definition
 
