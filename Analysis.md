@@ -50,48 +50,16 @@ usage: gsc [options]
 * Click `OK` button
 
 ### Command Line
-
-    rtm-gwas assoc [options]
-
-    Options
-
-    --vcf/--hmp/--ped    <>
-          Specify VCF/HapMap filename and PED/MAP filename prefix
-
-    --pheno    <>
-          Specify phenotype data filename
-
-    --covar    <>
-          Specify covariate data filename, e.g. eigenvectors of SNPLDB GSC matrix
-
-    --kin    <>
-          Specify kinship data filename for the LMM method
-
-    --out    <appassoc>
-          Output filename prefix
-
-    --method    <RTM>
-          Specify association analysis method, RTM/LM/LMM
-
-    --maxqtl    <>
-          Maximum number of QTLs for the RTM method
-
-    --maxrsq    <0.99>
-          Maximum model R-Square for the RTM method
-
-    --alpha    <0.05>
-          Significance level for the RTM method
-
-    --preselect    <0.05>
-          Threshold value for the pre-selection stage of the RTM method
-
-    --multtest    <>
-          Multiple testing correction, BON/FDR
-
-    --sstype    <1>
-          Sum of squares type for the RTM method
-
-    --no-gxe
-          Ignore GxE interaction effect
-
-
+```
+usage: assoc [options]
+  --alpha  <0.05>           significance level
+  --covar  <>               covariate file
+  --mtc  <>                 multiple testing correction, BON/FDR
+  --out  <assoc.out>        output file
+  --pheno  <>               phenotype file
+  --preselect  <0.05>       pre-selection threshold
+  --rsq  <0.99>             maximum model r-square
+  --sstype  <1>             sum of squares type
+  --vcf  <>                 VCF file
+  --no-gxe                  ignore GxE interaction effect
+```
