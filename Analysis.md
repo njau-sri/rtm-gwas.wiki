@@ -2,9 +2,9 @@
 
 ### Graphical User Interface
 
-* Click `SNPLDB...` item in `Analysis` menu
+* Click `SNPLDB` item in `Analysis` menu
 * Specify genotype data file in `Data` section, and the predefined block file if available
-* Adjust parameters in `Options` section
+* Adjust parameters in `Option` section
 * Click `OK` button
 
 ### Command Line
@@ -26,9 +26,9 @@ usage: snpldb [options]
 
 ### Graphical User Interface
 
-* Click `Eigen GSC...` item in `Analysis` menu
+* Click `GSC` item in `Analysis` menu
 * Specify genotype data file in `Data` section
-* Adjust the number of eigenvectors in `Options` section
+* Adjust the number of eigenvectors in `Option` section
 * Click `OK` button
 
 ### Command Line
@@ -44,9 +44,9 @@ usage: gsc [options]
 
 ### Graphical User Interface
 
-* Click `Association...` item in `Analysis` menu
-* Specify genotype/phenotype/covairate data file in `Data` section, kinship is also required for LMM
-* Adjust parameters in `Options` section, those parameters are only for the RTM-GWAS method
+* Click `Association` item in `Analysis` menu
+* Specify genotype/phenotype/covairate data file in `Data` section
+* Adjust parameters in `Option` section
 * Click `OK` button
 
 ### Command Line
