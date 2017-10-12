@@ -1,4 +1,4 @@
-# SNPLDB CONSTRUCTION
+# SNPLDB construction
 
 ### Graphical User Interface
 
@@ -37,7 +37,7 @@
     --block    <>
           Predefined block filename, each line with three column, chromosome, start and stop position
 
-# EIGENANALYSIS OF GSC MATRIX
+# Eigenvectors of SNPLDB GSC matrix
 
 ### Graphical User Interface
 
@@ -63,7 +63,7 @@
 
 
 
-# ASSOCIATION ANALYSIS
+# Association analysis
 
 ### Graphical User Interface
 
