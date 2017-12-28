@@ -1,6 +1,6 @@
 # Genotype data
 
-Genotype data must be in [VCF](https://vcftools.github.io/specs.html) file.
+Genotype data must be in the [Variant Call Format (VCF)](https://samtools.github.io/hts-specs/) file.
 
 # Phenotype data
 
