@@ -9,20 +9,20 @@
 * In `Analysis` menu, click `SNPLDB` item
 * Specify HapMap file format, click `Browse...` button to choose `geno.vcf`
 * Click `OK` to start computing
-* The output SNPLDB marker genotype data will be save to user home folder by default
+* The output SNPLDB marker genotype data will be saved to user home folder by default
 
 # The SNPLDB GSC matrix
 
 * In `Analysis` menu, click `GSC` item
 * Specify VCF file format, click `Browse...` button to choose `snpldb.out.vcf`
 * Click `OK` to start computing
-* The output GSC matrix and eigenvector file will be save to user home folder by default
+* The output GSC matrix and eigenvector file will be saved to user home folder by default
 
 # Association analysis
 
 * In `Analysis` menu, click `Association` item
 * Specify VCF file format, click `Browse...` button to choose `snpldb.out.vcf`
-* Specify phentype file, `pheno.txt`
+* Specify phenotype file, `pheno.txt`
 * Specify covariate file as the eigenvector file, `gsc.out.evec`
 * Click `OK` to start computing
 * The output QTL detection and model fit file will be save to user home folder by default
