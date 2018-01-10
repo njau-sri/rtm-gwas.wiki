@@ -58,8 +58,7 @@ usage: assoc [options]
   --out  <assoc.out>        output file
   --pheno  <>               phenotype file
   --preselect  <0.05>       pre-selection threshold
-  --rsq  <0.99>             maximum model r-square
-  --sstype  <1>             sum of squares type
+  --rsq  <0.95>             maximum model r-square
   --vcf  <>                 VCF file
   --no-gxe                  ignore GxE interaction effect
 ```
