@@ -14,6 +14,18 @@ A list of detected loci (marker names) for each trait.
 
 Type I (III) ANOVA table of the final multi-locus model.
 
+### R2 calculation
+
+R2_i = SSQ_i / SST
+
+SST = SSQ_1 + SSQ_2 + ... + SSQ_n + SSE
+
+SSQ_i, the sum of squares of i-th locus
+
+SSP, the total sum of squares
+
+SSE, the sum of squares of error
+
 | >Trait-1 | | | | | |
 |-|-|-|-|-|-|
 | Source | DF | SS | MS | F | p |
