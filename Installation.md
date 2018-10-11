@@ -10,7 +10,7 @@ To build RTM-GWAS from source, please check the script file `build.sh` for more 
 
 * Boost
 
-### Linux
+# Linux - CentOS 7
 
 ```shell
 
@@ -54,62 +54,47 @@ tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
 
 ```
 
-### Linux & Windows
+# Windows - CentOS 7
 
-build-rtm-gwas.sh
+```shell
 
-```
-#!/bin/bash
+TOP=$(pwd)
+
+# CROSS=i686-w64-mingw32-
+CROSS=x86_64-w64-mingw32-
 
 rm -rf snpldb
-rm -rf gsc
-rm -rf assoc
-rm -rf rtm-gwas
-
 git clone https://github.com/njau-sri/snpldb.git
+
+rm -rf gsc
 git clone https://github.com/njau-sri/gsc.git
+
+rm -rf assoc
 git clone https://github.com/njau-sri/assoc.git
+
+rm -rf rtm-gwas
 git clone https://github.com/njau-sri/rtm-gwas.git
 
-cd snpldb
-chmod +x build.sh
-./build.sh lnx64 || exit 1
-./build.sh win32 || exit 1
-./build.sh win64 || exit 1
+cd ${TOP}/snpldb
+${CROSS}g++ *.cpp -o snpldb.exe -s -O2 -std=c++11 -static
 
-cd ../gsc
-chmod +x build.sh
-./build.sh lnx64 || exit 1
-./build.sh win32 || exit 1
-./build.sh win64 || exit 1
+cd ${TOP}/gsc
+${CROSS}g++ *.cpp -o gsc-$1/gsc.exe -s -O2 -std=c++11 -static -llapack -lrefblas -lgfortran -lquadmath
 
-cd ../assoc
-chmod +x build.sh
-./build.sh lnx64 || exit 1
-./build.sh win32 || exit 1
-./build.sh win64 || exit 1
+cd ${TOP}/assoc
+${CROSS}g++ *.cpp -o assoc.exe -s -O2 -std=c++11 -static -lopenblas -lgfortran -lquadmath
 
-cd ../rtm-gwas
-chmod +x build.sh
-./build.sh lnx64 || exit 1
-./build.sh win32 || exit 1
-./build.sh win64 || exit 1
+cd ${TOP}/rtm-gwas
+${CROSS}qmake-qt4
+make release
+${CROSS}strip -s rtm-gwas.exe
 
-cp ../snpldb/snpldb-lnx64/snpldb     rtm-gwas-lnx64/
-cp ../gsc/gsc-lnx64/gsc              rtm-gwas-lnx64/
-cp ../assoc/assoc-lnx64/assoc        rtm-gwas-lnx64/
-cp ../snpldb/snpldb-win32/snpldb.exe rtm-gwas-win32/
-cp ../gsc/gsc-win32/gsc.exe          rtm-gwas-win32/
-cp ../assoc/assoc-win32/assoc.exe    rtm-gwas-win32/
-cp ../snpldb/snpldb-win64/snpldb.exe rtm-gwas-win64/
-cp ../gsc/gsc-win64/gsc.exe          rtm-gwas-win64/
-cp ../assoc/assoc-win64/assoc.exe    rtm-gwas-win64/
-
-tar zcf ../rtm-gwas-lnx64.tar.gz rtm-gwas-lnx64
-tar zcf ../rtm-gwas-win32.tar.gz rtm-gwas-win32
-tar zcf ../rtm-gwas-win64.tar.gz rtm-gwas-win64
-
-cd ..
-```
+cd ${TOP}
+mkdir rtm-gwas-bin
+cp ${TOP}/snpldb/snpldb.exe rtm-gwas-bin/
+cp ${TOP}/gsc/gsc.exe rtm-gwas-bin/
+cp ${TOP}/assoc/assoc.exe rtm-gwas-bin/
+cp ${TOP}/rtm-gwas/rtm-gwas.exe rtm-gwas-bin/
+tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
 
 ### Mac OS X
