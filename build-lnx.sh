@@ -2,6 +2,8 @@
 
 TOP=$(pwd)
 
+BINDIR=rtm-gwas-win
+
 rm -rf snpldb
 git clone https://github.com/njau-sri/snpldb.git
 
@@ -29,9 +31,9 @@ make
 strip -s rtm-gwas
 
 cd ${TOP}
-mkdir rtm-gwas-bin
-cp ${TOP}/snpldb/snpldb rtm-gwas-bin/
-cp ${TOP}/gsc/gsc rtm-gwas-bin/
-cp ${TOP}/assoc/assoc rtm-gwas-bin/
-cp ${TOP}/rtm-gwas/rtm-gwas rtm-gwas-bin/
-tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
+mkdir $BINDIR
+cp ${TOP}/snpldb/snpldb ${BINDIR}/
+cp ${TOP}/gsc/gsc ${BINDIR}/
+cp ${TOP}/assoc/assoc ${BINDIR}/
+cp ${TOP}/rtm-gwas/rtm-gwas ${BINDIR}/
+tar zcf ${BINDIR}.tar.gz ${BINDIR}

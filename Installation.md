@@ -20,6 +20,8 @@ To build RTM-GWAS from source, please check the script file `build.sh` for more 
 
 TOP=$(pwd)
 
+BINDIR=rtm-gwas-win
+
 rm -rf snpldb
 git clone https://github.com/njau-sri/snpldb.git
 
@@ -47,12 +49,12 @@ make
 strip -s rtm-gwas
 
 cd ${TOP}
-mkdir rtm-gwas-bin
-cp ${TOP}/snpldb/snpldb rtm-gwas-bin/
-cp ${TOP}/gsc/gsc rtm-gwas-bin/
-cp ${TOP}/assoc/assoc rtm-gwas-bin/
-cp ${TOP}/rtm-gwas/rtm-gwas rtm-gwas-bin/
-tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
+mkdir $BINDIR
+cp ${TOP}/snpldb/snpldb ${BINDIR}/
+cp ${TOP}/gsc/gsc ${BINDIR}/
+cp ${TOP}/assoc/assoc ${BINDIR}/
+cp ${TOP}/rtm-gwas/rtm-gwas ${BINDIR}/
+tar zcf ${BINDIR}.tar.gz ${BINDIR}
 
 ```
 
@@ -65,6 +67,8 @@ tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
 #!/bin/bash
 
 TOP=$(pwd)
+
+BINDIR=rtm-gwas-win
 
 # CROSS=i686-w64-mingw32-
 CROSS=x86_64-w64-mingw32-
@@ -96,12 +100,12 @@ make release
 ${CROSS}strip -s rtm-gwas.exe
 
 cd ${TOP}
-mkdir rtm-gwas-bin
-cp ${TOP}/snpldb/snpldb.exe rtm-gwas-bin/
-cp ${TOP}/gsc/gsc.exe rtm-gwas-bin/
-cp ${TOP}/assoc/assoc.exe rtm-gwas-bin/
-cp ${TOP}/rtm-gwas/rtm-gwas.exe rtm-gwas-bin/
-tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
+mkdir $BINDIR
+cp ${TOP}/snpldb/snpldb.exe ${BINDIR}/
+cp ${TOP}/gsc/gsc.exe ${BINDIR}/
+cp ${TOP}/assoc/assoc.exe ${BINDIR}/
+cp ${TOP}/rtm-gwas/rtm-gwas.exe ${BINDIR}/
+tar zcf ${BINDIR}.tar.gz ${BINDIR}
 
 ```
 
