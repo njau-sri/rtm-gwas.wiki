@@ -49,6 +49,7 @@ make
 strip -s rtm-gwas
 
 cd ${TOP}
+rm -rf $BINDIR
 mkdir $BINDIR
 cp ${TOP}/snpldb/snpldb ${BINDIR}/
 cp ${TOP}/gsc/gsc ${BINDIR}/
@@ -97,14 +98,15 @@ ${CROSS}g++ *.cpp -o assoc.exe -s -O2 -std=c++11 -static -lopenblas -lgfortran -
 cd ${TOP}/rtm-gwas
 ${CROSS}qmake-qt4
 make release
-${CROSS}strip -s rtm-gwas.exe
+${CROSS}strip -s release/rtm-gwas.exe
 
 cd ${TOP}
+rm -rf $BINDIR
 mkdir $BINDIR
 cp ${TOP}/snpldb/snpldb.exe ${BINDIR}/
 cp ${TOP}/gsc/gsc.exe ${BINDIR}/
 cp ${TOP}/assoc/assoc.exe ${BINDIR}/
-cp ${TOP}/rtm-gwas/rtm-gwas.exe ${BINDIR}/
+cp ${TOP}/rtm-gwas/release/rtm-gwas.exe ${BINDIR}/
 tar zcf ${BINDIR}.tar.gz ${BINDIR}
 
 ```

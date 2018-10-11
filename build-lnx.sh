@@ -31,6 +31,7 @@ make
 strip -s rtm-gwas
 
 cd ${TOP}
+rm -rf $BINDIR
 mkdir $BINDIR
 cp ${TOP}/snpldb/snpldb ${BINDIR}/
 cp ${TOP}/gsc/gsc ${BINDIR}/
