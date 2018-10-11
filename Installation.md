@@ -103,4 +103,6 @@ cp ${TOP}/assoc/assoc.exe rtm-gwas-bin/
 cp ${TOP}/rtm-gwas/rtm-gwas.exe rtm-gwas-bin/
 tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
 
-### Mac OS X
+```
+
+# Mac OS X
