@@ -2,7 +2,7 @@
 
 TOP=$(pwd)
 
-BINDIR=rtm-gwas-win
+BINDIR=rtm-gwas-lnx
 
 rm -rf snpldb
 git clone https://github.com/njau-sri/snpldb.git

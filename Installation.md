@@ -20,7 +20,7 @@ To build RTM-GWAS from source, please check the script file `build.sh` for more 
 
 TOP=$(pwd)
 
-BINDIR=rtm-gwas-win
+BINDIR=rtm-gwas-lnx
 
 rm -rf snpldb
 git clone https://github.com/njau-sri/snpldb.git
