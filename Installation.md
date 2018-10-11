@@ -111,4 +111,10 @@ tar zcf ${BINDIR}.tar.gz ${BINDIR}
 
 ```
 
+# Windows - MSYS2
+
+
+
 # Mac OS X
+
+
