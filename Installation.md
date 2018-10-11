@@ -10,7 +10,7 @@ To build RTM-GWAS from source, please check the script file `build.sh` for more 
 
 * Boost
 
-### Linux - 
+### Linux
 
 ```shell
 
