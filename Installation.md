@@ -12,6 +12,8 @@ To build RTM-GWAS from source, please check the script file `build.sh` for more 
 
 # Linux - CentOS 7
 
+[build-lnx.sh](build-lnx.sh)
+
 ```shell
 
 #!/bin/bash
@@ -55,6 +57,8 @@ tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
 ```
 
 # Windows - CentOS 7
+
+[build-win.sh](build-win.sh)
 
 ```shell
 
