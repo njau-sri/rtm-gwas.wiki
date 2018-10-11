@@ -62,6 +62,8 @@ tar zcf rtm-gwas-bin.tar.gz rtm-gwas-bin
 
 ```shell
 
+#!/bin/bash
+
 TOP=$(pwd)
 
 # CROSS=i686-w64-mingw32-
@@ -83,7 +85,7 @@ cd ${TOP}/snpldb
 ${CROSS}g++ *.cpp -o snpldb.exe -s -O2 -std=c++11 -static
 
 cd ${TOP}/gsc
-${CROSS}g++ *.cpp -o gsc-$1/gsc.exe -s -O2 -std=c++11 -static -llapack -lrefblas -lgfortran -lquadmath
+${CROSS}g++ *.cpp -o gsc.exe -s -O2 -std=c++11 -static -llapack -lrefblas -lgfortran -lquadmath
 
 cd ${TOP}/assoc
 ${CROSS}g++ *.cpp -o assoc.exe -s -O2 -std=c++11 -static -lopenblas -lgfortran -lquadmath
