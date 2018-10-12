@@ -111,7 +111,7 @@ tar zcf ${BINDIR}.tar.gz ${BINDIR}
 
 ```
 
-# Mac OS X
+# macOS High Sierra
 
 [build-mac.sh](build-mac.sh)
 
