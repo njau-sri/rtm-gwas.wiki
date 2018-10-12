@@ -113,7 +113,7 @@ tar zcf ${BINDIR}.tar.gz ${BINDIR}
 
 # Mac OS X
 
-build-mac.sh
+[build-mac.sh](build-mac.sh)
 
 ```shell
 
