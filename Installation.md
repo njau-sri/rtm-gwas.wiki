@@ -16,7 +16,7 @@ https://github.com/njau-sri/rtm-gwas/tree/master/deps
 
 * MinGW GCC, https://github.com/msys2/msys2/wiki
 
-* Visual Studio Community 2017 (Only for MKL on Windows)
+* Visual Studio Community 2017 (Only for MKL on Windows), https://visualstudio.microsoft.com/vs/
 
 # Required libraries
 
