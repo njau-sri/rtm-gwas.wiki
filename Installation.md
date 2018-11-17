@@ -1,12 +1,12 @@
-The pre-built binaries and sample data can be downloaded from
+The pre-built binaries and sample data can be downloaded from:
 
-https://github.com/njau-sri/rtm-gwas/releases. 
+https://github.com/njau-sri/rtm-gwas/releases
 
 To build RTM-GWAS from source, compilation environment must be set up correctly.
 
 CentOS 7 and macOS High Sierra are used to build RTM-GWAS.
 
-Details are available at
+Details are available at:
 
 https://github.com/njau-sri/rtm-gwas/tree/master/deps
 
