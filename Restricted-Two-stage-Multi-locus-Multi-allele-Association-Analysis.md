@@ -1,1 +1,0 @@
-Restricted Two-stage Multi-locus Multi-allele Association Analysis
