@@ -1,0 +1,1 @@
+Genetic Similarity Coefficient (GSC)
