@@ -30,6 +30,6 @@ RTM-GWAS modules were separated into different repositories, this repository con
 
 RTM-GWAS runs both with graphical user interface (GUI) and command-line interface (CLI).
 
-To launch GUI, double-click the executable GUI program `rtm-was-gui`.
+To launch GUI, execute the executable GUI program `rtm-was-gui`.
 
 To launch CLI, execute each module binary `rtm-gwas-snpldb`, `rtm-gwas-gsc`, `rtm-gwas-assoc`, respectively.
