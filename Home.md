@@ -26,7 +26,7 @@ RTM-GWAS modules were separated into different repositories, this repository con
 
 3. Perform association analysis using multi-locus multi-allele model
 
-## Usage
+## Run
 
 RTM-GWAS runs both with graphical user interface (GUI) and command-line interface (CLI).
 
