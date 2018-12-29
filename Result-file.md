@@ -1,6 +1,28 @@
+# RTM-GWAS-SNPLDB
+
+### .vcf
+
+### .block
+
+### .allele
+
+# RTM-GWAS-GSC
+
+### .mat
+
+The symmetric genetic similarity coefficient (GSC) matrix
+
+### .eval
+
+The engenvalues of the GSC matrix
+
+### .evec
+
+The eigenvectors of the GSC matrix
+
 # RTM-GWAS-ASSOC
 
-### assoc.out.loc
+### .loc
 
 A list of detected loci (marker names) for each trait.
 
@@ -12,7 +34,7 @@ A list of detected loci (marker names) for each trait.
 | LDB_3_3000 |
 | LDB_4_4000 |
 
-### assoc.out.aov1 (.aov3)
+### .aov1 (.aov3)
 
 Type I (III) ANOVA table of the final multi-locus model.
 
@@ -33,7 +55,7 @@ SST, the total sum of squares
 
 SSE, the sum of squares of error
 
-### assoc.out.est
+### .est
 
 Model effect estimates (including allele effect).
 
@@ -42,7 +64,7 @@ Model effect estimates (including allele effect).
 | Parameter | Estimate |
 | ... |
 
-### assoc.out.ps
+### .pval
 
 p-value of each marker at the forward selection procedure.
 
