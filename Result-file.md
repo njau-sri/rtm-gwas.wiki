@@ -1,4 +1,6 @@
-# assoc.out.loc
+# RTM-GWAS-ASSOC
+
+### assoc.out.loc
 
 A list of detected loci (marker names) for each trait.
 
@@ -10,7 +12,7 @@ A list of detected loci (marker names) for each trait.
 | LDB_3_3000 |
 | LDB_4_4000 |
 
-# assoc.out.aov1 (.aov3)
+### assoc.out.aov1 (.aov3)
 
 Type I (III) ANOVA table of the final multi-locus model.
 
@@ -19,7 +21,7 @@ Type I (III) ANOVA table of the final multi-locus model.
 | Source | DF | SS | MS | F | p |
 | ... |
 
-### R2 calculation
+**R2 calculation**
 
 R2_i = SSQ_i / SST
 
@@ -31,7 +33,7 @@ SST, the total sum of squares
 
 SSE, the sum of squares of error
 
-# assoc.out.est
+### assoc.out.est
 
 Model effect estimates (including allele effect).
 
@@ -40,7 +42,7 @@ Model effect estimates (including allele effect).
 | Parameter | Estimate |
 | ... |
 
-# assoc.out.ps
+### assoc.out.ps
 
 p-value of each marker at the forward selection procedure.
 
