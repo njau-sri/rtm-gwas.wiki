@@ -2,9 +2,15 @@
 
 ### .vcf
 
+The SNPLDB genotype data file in VCF format
+
 ### .block
 
+The estimated genomic block information
+
 ### .allele
+
+The haplotype code for each marker
 
 # RTM-GWAS-GSC
 
