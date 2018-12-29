@@ -4,7 +4,7 @@
 
     usage: rtm-gwas-snpldb [options]
 
-| Option | Description |
+| SNPLDB Option | Description |
 |-|-|
 | --out | output file prefix, defaults to **rtm-gwas-snpldb.out** |
 | --vcf | **REQUIRED**, SNP genotype data file in VCF format (.vcf) |
