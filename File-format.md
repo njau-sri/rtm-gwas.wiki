@@ -19,7 +19,7 @@ The covariate data file uses exactly the same format as phenotype data.
 
 # Genetic relationship matrix
 
-Genetic relationship matrix is a n*n symmetric matrix and stored in n*(n+1) table format, where the first column contains individual labels. Missing data is not allowed.
+Genetic relationship matrix is a N\*N symmetric matrix and stored in N\*(N+1) table format, where the first column contains individual labels. Missing data is not allowed.
 
 | N1 | 1 | 0.607 | 0.653 | 0.579 |
 |-|-|-|-|-|
