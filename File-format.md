@@ -19,11 +19,13 @@ The covariate data file uses exactly the same format as phenotype data.
 
 # Genetic relationship matrix
 
-| N1 | 1.000 | 0.607 | 0.653 | 0.579 |
-|-|-|-|-|
-| N2 | 0.607 | 1.000 | 0.572 | 0.710 |
-| N3 | 0.653 | 0.572 | 1.000 | 0.584 |
-| N4 | 0.579 | 0.710 | 0.584 | 1.000 |
+Genetic relationship matrix is a n*n symmetric matrix and stored in n*(n+1) table format, where the first column contains individual labels. Missing data is not allowed.
+
+| N1 | 1 | 0.607 | 0.653 | 0.579 |
+|-|-|-|-|-|
+| N2 | 0.607 | 1 | 0.572 | 0.710 |
+| N3 | 0.653 | 0.572 | 1 | 0.584 |
+| N4 | 0.579 | 0.710 | 0.584 | 1 |
 
 # Predefined genomic block file
 
