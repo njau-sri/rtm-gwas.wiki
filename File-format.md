@@ -1,8 +1,8 @@
-# Genotype data file
+# Genotype
 
 Genotype data must be in the [Variant Call Format (VCF)](https://samtools.github.io/hts-specs/) file.
 
-# Phenotype data file
+# Phenotype
 
 The phenotype data file is a white-space (SPACE/TAB) delimited file. The first row contains the column names, and each additional row contains all observation data associated with a single individual. The first column describes individual identifiers, while the following columns describe the phenotype data for a single trait. Missing data are represented by `"?"`, `"NA"` or `"."`. Phenotype data from multiple environments and replicates is also supported, and columns representing the environment and replication should be named as `_ENV_` and `_BLK_`. For example:
 
@@ -13,9 +13,17 @@ The phenotype data file is a white-space (SPACE/TAB) delimited file. The first r
 | N3 | 16.2 | 16.5 |
 | N4 | 14.7 | 14.1 |
 
-# Covariate data file
+# Covariate
 
 The covariate data file uses exactly the same format as phenotype data.
+
+# Genetic relationship matrix
+
+| N1 | 1.000 | 0.607 | 0.653 | 0.579 |
+|-|-|-|-|
+| N2 | 0.607 | 1.000 | 0.572 | 0.710 |
+| N3 | 0.653 | 0.572 | 1.000 | 0.584 |
+| N4 | 0.579 | 0.710 | 0.584 | 1.000 |
 
 # Predefined genomic block file
 
