@@ -5,8 +5,8 @@
     usage: rtm-gwas-snpldb [options]
 
 | Option | Description |
-|----------|-|
-| --out | output file prefix, defaults to **rtm-gwas-snpldb.out** |
+|-|-|
+| --out &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | output file prefix, defaults to **rtm-gwas-snpldb.out** |
 | --vcf | **REQUIRED**, SNP genotype data file in VCF format (.vcf) |
 | --maxlen | specify maximum length of blocks, defaults to **100000** |
 | --maf | specify the minimum minor haplotype frequency, defaults to **0.01** |
