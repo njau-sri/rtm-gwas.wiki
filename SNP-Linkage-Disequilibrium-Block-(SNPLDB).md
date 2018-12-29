@@ -4,8 +4,8 @@
 
     usage: rtm-gwas-snpldb [options]
 
-| SNPLDB Option | Description |
-|-|-|
+| Option | Description |
+|----------|-|
 | --out | output file prefix, defaults to **rtm-gwas-snpldb.out** |
 | --vcf | **REQUIRED**, SNP genotype data file in VCF format (.vcf) |
 | --maxlen | specify maximum length of blocks, defaults to **100000** |
