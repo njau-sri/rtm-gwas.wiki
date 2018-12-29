@@ -1,1 +1,18 @@
-Multi Locus Association Analysis
+# Multi Locus Association Analysis
+
+### Command Line Options
+
+    usage: rtm-gwas-assoc [options]
+
+| Option | Description |
+|-|-|
+| --out | output file prefix <br> default: **rtm-gwas-assoc.out** |
+| --vcf | SNP genotype data file in VCF format (.vcf) <br> **REQUIRED** |
+| --pheno | specify phenotype data file <br> **REQUIRED** |
+| --covar | specify covariate data file for population structure bias correction <br> e.g. the eigenvectors of SNPLDB GSC |
+| --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
+| --alpha | significance level for association test <br> default: **0.05** |
+| --rsq | specify the maximum model r-square for multi-locus model <br> default: **0.95** |
+| --no-gxe | ignore GxE interaction effect <br> modeled by default in multi-locus model |
+| --preselect | specify the threshold in pre-selection for markers <br> default: **0.05** |
+| --mtc | specify method for multiple testing correction (BON, FDR, HOLM) <br> normally not required for RTM-GWAS, default: **NONE** |
