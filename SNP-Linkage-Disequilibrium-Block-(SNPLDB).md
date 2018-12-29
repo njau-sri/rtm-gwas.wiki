@@ -7,7 +7,7 @@
 | Option | Description |
 |-|-|
 | --out | output file prefix <br> default: **rtm-gwas-snpldb.out** |
-| --vcf | **REQUIRED**, SNP genotype data file in VCF format (.vcf) |
+| --vcf | SNP genotype data file in VCF format (.vcf) <br> **REQUIRED** |
 | --maxlen | specify maximum length of blocks <br> default: **100000** |
 | --maf | specify the minimum minor haplotype frequency <br> default: **0.01** |
 | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
