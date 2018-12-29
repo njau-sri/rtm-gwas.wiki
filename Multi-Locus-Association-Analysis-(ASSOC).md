@@ -1,4 +1,4 @@
-# Multi Locus Association Analysis
+# Multi Locus Association Analysis (ASSOC)
 
 ### Command Line Options
 
