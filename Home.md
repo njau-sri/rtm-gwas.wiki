@@ -7,7 +7,7 @@ Please feel free to contact us if you have any questions in using RTM-GWAS.
 
 ### Citation
 
-He J, Meng S, Zhao T, Xing G, Yang S, Li Y, Guan R, Lu J, Wang Y, Xing Q, Yang B, Gai J (2017) An innovative procedure of genome-wide association analysis fits studies on germplasm population and plant breeding. Theor Appl Genet. DOI: [10.1007/s00122-017-2962-9](https://doi.org/10.1007/s00122-017-2962-9)
+Jianbo He, Shan Meng, Tuanjie Zhao, Guangnan Xing, Shouping Yang, Yan Li, Rongzhan Guan, Jiangjie Lu, Yufeng Wang, Qiuju Xia, Bing Yang, Junyi Gai, An innovative procedure of genome-wide association analysis fits studies on germplasm population and plant breeding, Theor Appl Genet, 2017, 130: 2327-2343. doi: [10.1007/s00122-017-2962-9](https://doi.org/10.1007/s00122-017-2962-9)
 
 ## Install
 
