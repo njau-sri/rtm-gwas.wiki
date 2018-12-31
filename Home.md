@@ -7,7 +7,15 @@ Please feel free to contact us if you have any questions in using RTM-GWAS.
 
 ### Citation
 
-Jianbo He, Shan Meng, Tuanjie Zhao, Guangnan Xing, Shouping Yang, Yan Li, Rongzhan Guan, Jiangjie Lu, Yufeng Wang, Qiuju Xia, Bing Yang, Junyi Gai, An innovative procedure of genome-wide association analysis fits studies on germplasm population and plant breeding, Theor Appl Genet, 2017, 130: 2327-2343. doi: [10.1007/s00122-017-2962-9](https://doi.org/10.1007/s00122-017-2962-9)
+* Jianbo He, Shan Meng, Tuanjie Zhao, Guangnan Xing, Shouping Yang, Yan Li, Rongzhan Guan, Jiangjie Lu, Yufeng Wang, Qiuju Xia, Bing Yang, Junyi Gai, An innovative procedure of genome-wide association analysis fits studies on germplasm population and plant breeding, Theor Appl Genet, 2017, 130: 2327-2343. doi: [10.1007/s00122-017-2962-9](https://doi.org/10.1007/s00122-017-2962-9)
+
+Application to Nested Association Mapping (NAM) population
+
+* Shuguang Li, Yongce Cao, Jianbo He, Tuanjie Zhao*, Junyi Gai*, Detecting the QTL-allele system conferring flowering date in a nested association mapping population of soybean using a novel procedure, Theor Appl Genet, 2017, 130:2297-2314. doi: [10.1007/s00122-017-2960-y](https://doi.org/10.1007/s00122-017-2960-y)
+
+Application to Recombinant Inbred Line (RIL) population
+
+* Liyuan Pan, Jianbo He, Tuanjie Zhao, Guangnan Xing, Yufeng Wang, Deyue Yu, Shouyi Chen, Junyi Gai*, Powerful and efficient QTL detection of flowering date in a soybean RIL population using the novel restricted two-stage multi-locus GWAS procedure, Theor Appl Genet, 2018, 131:2581-2599. doi: [10.1007/s00122-018-3174-7](https://doi.org/10.1007/s00122-018-3174-7)
 
 ## Install
 
