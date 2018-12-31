@@ -11,7 +11,7 @@ Please feel free to contact us if you have any questions in using RTM-GWAS.
 
 _Application to Nested Association Mapping (NAM) population_
 
-* Shuguang Li, Yongce Cao, Jianbo He, Tuanjie Zhao*, Junyi Gai*, Detecting the QTL-allele system conferring flowering date in a nested association mapping population of soybean using a novel procedure, Theor Appl Genet, 2017, 130:2297-2314. doi: [10.1007/s00122-017-2960-y](https://doi.org/10.1007/s00122-017-2960-y)
+* Shuguang Li, Yongce Cao, Jianbo He, Tuanjie Zhao, Junyi Gai, Detecting the QTL-allele system conferring flowering date in a nested association mapping population of soybean using a novel procedure, Theor Appl Genet, 2017, 130:2297-2314. doi: [10.1007/s00122-017-2960-y](https://doi.org/10.1007/s00122-017-2960-y)
 
 _Application to Recombinant Inbred Line (RIL) population_
 
