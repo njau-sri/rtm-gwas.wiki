@@ -52,5 +52,5 @@ https://github.com/njau-sri/rtm-gwas/blob/master/install-macos.sh
 
 **Compile for macOS**
 
-    install-macos.sh
+    ./install-macos.sh
 
