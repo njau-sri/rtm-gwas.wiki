@@ -38,19 +38,19 @@ https://github.com/njau-sri/rtm-gwas/blob/master/install-cross.sh
 
 https://github.com/njau-sri/rtm-gwas/blob/master/install-macos.sh
 
-Compile for 64-bit Linux
+**Compile for 64-bit Linux**
 
     ./install-cross.sh glnx64
 
-Compile for 64-bit Windows
+**Compile for 64-bit Windows**
 
     ./install-cross.sh win64
 
-Compile for 32-bit Windows
+**Compile for 32-bit Windows**
 
     ./install-cross.sh win32
 
-Compile for macOS
+**Compile for macOS**
 
     install-macos.sh
 
