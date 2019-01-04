@@ -1,6 +1,6 @@
 # RTM-GWAS
 
-Please feel free to contact us if you have any questions in using RTM-GWAS.
+Please do not hesitate to contact us if you have any questions when using RTM-GWAS.
 
 * Jianbo He hjbxyz@gmail.com
 * Junyi Gai sri@njau.edu.cn
