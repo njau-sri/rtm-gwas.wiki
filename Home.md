@@ -31,7 +31,7 @@ RTM-GWAS consists of four modules, and they were separated into different reposi
 
 - [rtm-gwas-gsc](https://github.com/njau-sri/rtm-gwas-gsc): the genetic similarity coefficient (GSC) module for computing the GSC matrix and its eigenvectors based on genome-wide SNPLDBs
 
-- [rtm-gwas-assoc](https://github.com/njau-sri/rtm-gwas-assoc): the association analysis module for association analysis using two-stage multi-locus multi-allele model
+- [rtm-gwas-assoc](https://github.com/njau-sri/rtm-gwas-assoc): the association analysis module for association test using restricted two-stage multi-locus multi-allele model
 
 - [rtm-gwas-gui](https://github.com/njau-sri/rtm-gwas-gui): the graphical user interface
 
