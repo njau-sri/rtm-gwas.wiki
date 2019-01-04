@@ -29,3 +29,22 @@ https://github.com/njau-sri/rtm-gwas/tree/master/deps
 * Boost, http://www.boost.org/
 
 * Qt, http://www.qt.io/
+
+# Compile
+
+Compile for 64-bit Linux
+
+    ./install-cross.sh glnx64
+
+Compile for 64-bit Windows
+
+    ./install-cross.sh win64
+
+Compile for 32-bit Windows
+
+    ./install-cross.sh win32
+
+Compile for macOS
+
+    install-macos.sh
+
