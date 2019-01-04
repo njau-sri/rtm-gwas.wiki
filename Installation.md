@@ -32,6 +32,12 @@ https://github.com/njau-sri/rtm-gwas/tree/master/deps
 
 # Compile
 
+Please check building script files for detail
+
+https://github.com/njau-sri/rtm-gwas/blob/master/install-cross.sh
+
+https://github.com/njau-sri/rtm-gwas/blob/master/install-macos.sh
+
 Compile for 64-bit Linux
 
     ./install-cross.sh glnx64
