@@ -1,28 +1,55 @@
-# Data preparation
+# Download Tutorial Data
 
-* Download and extract `sample_data.tar.gz` to get the genotype and phenotype data file
-* The genotype data file `geno.vcf` is in VCF format
-* The phenotype data file is `pheno.txt`
+_RTM-GWAS_Tutorial_Data.zip_
 
-# SNPLDB marker construction
+https://sourceforge.net/projects/rtm-gwas/files/tutorial/
 
-* In `Analysis` menu, click `SNPLDB` item
-* Specify HapMap file format, click `Browse...` button to choose `geno.vcf`
-* Click `OK` to start computing
-* The output SNPLDB marker genotype data will be saved to user home folder by default
+[![Download Tutorial Data](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/rtm-gwas/files/tutorial/)
 
-# The SNPLDB GSC matrix
+# Using Command-Line User Interface
 
-* In `Analysis` menu, click `GSC` item
-* Specify VCF file format, click `Browse...` button to choose `snpldb.out.vcf`
-* Click `OK` to start computing
-* The output GSC matrix and eigenvector file will be saved to user home folder by default
+### 1. Controlling the number of threads
 
-# Association analysis
+    export OMP_NUM_THREADS=4
 
-* In `Analysis` menu, click `Association` item
-* Specify VCF file format, click `Browse...` button to choose `snpldb.out.vcf`
-* Specify phenotype file, `pheno.txt`
-* Specify covariate file as the eigenvector file, `gsc.out.evec`
-* Click `OK` to start computing
-* The output QTL detection and model fit file will be save to user home folder by default
+### 2. Constructing SNPLDB marker
+
+    rtm-gwas-snpldb --openmp --vcf snp.vcf
+
+### 3. Computing eigenvectors of GSC matrix
+
+    rtm-gwas-gsc --vcf rtm-gwas-snpldb.out.vcf
+
+### 4. Performing association analysis
+
+    rtm-gwas-assoc --openmp --vcf rtm-gwas-snpldb.out.vcf --pheno pheno.txt --covar rtm-gwas-gsc.out.evec
+
+# Using Graphical User Interface
+
+### 1. Constructing SNPLDB marker
+
+In menu **Analysis**, click **SNPLDB** item
+
+In **VCF** field, click **Browse...** button to choose `SNP` genotype data file in VCF format 
+
+Click **OK** to start computing
+
+### 2. Computing eigenvectors of GSC matrix
+
+In menu **Analysis**, click **GSC** item
+
+In **VCF** field, click **Browse...** button to choose `SNPLDB` genotype data file in VCF format 
+
+Click **OK** to start computing
+
+### 3. Performing association analysis
+
+In menu **Analysis**, click **Association** item
+
+In **VCF** field, click **Browse...** button to choose `SNPLDB` genotype data file in VCF format
+
+In **Phenotype** field, click **Browse...** button to choose phenotype data file
+
+In **Covariate** field, click **Browse...** button to choose covariate data file
+
+Click **OK** to start computing
