@@ -26,6 +26,8 @@ https://sourceforge.net/projects/rtm-gwas/files/tutorial/
 
 # Using Graphical User Interface
 
+Launch `rtm-gwas-gui`
+
 ### 1. Constructing SNPLDB marker
 
 In menu **Analysis**, click **SNPLDB** item
