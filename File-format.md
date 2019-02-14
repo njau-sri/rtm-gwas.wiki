@@ -2,6 +2,8 @@
 
 Genotype data must be in the [Variant Call Format (VCF)](https://samtools.github.io/hts-specs/) file.
 
+Note: conversion between genotype formats can be done with gconv (https://github.com/njau-sri/gconv).
+
 # Phenotype
 
 The phenotype data file is a white-space (SPACE/TAB) delimited file. The first row contains the column names, and each additional row contains all observation data associated with a single individual. The first column describes individual identifiers, while the following columns describe the phenotype data for a single trait. Missing data are represented by `"?"`, `"NA"` or `"."`. Phenotype data from multiple environments and replicates is also supported, and columns representing the environment and replication should be named as `_ENV_` and `_BLK_`. For example:
