@@ -47,6 +47,10 @@ RTM-GWAS consists of four modules, and they were separated into different reposi
 
 RTM-GWAS runs both with graphical user interface (GUI) and command-line interface (CLI).
 
-To launch GUI, execute the executable GUI program `rtm-was-gui`.
+To launch GUI, execute the executable GUI program `rtm-was-gui`. On Linux, the Qt runtime library is required to run GUI.
+
+Ubuntu: `apt install qt4-default`
+
+Fedora: `yum install qt`
 
 To launch CLI, execute each module binary `rtm-gwas-snpldb`, `rtm-gwas-gsc`, `rtm-gwas-assoc`, respectively.
