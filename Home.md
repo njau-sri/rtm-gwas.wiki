@@ -37,11 +37,11 @@ RTM-GWAS consists of four modules, and they were separated into different reposi
 
 ## The RTM-GWAS procedure
 
-1. [Construct SNPLDBs from genome-wide SNPs](SNP-Linkage-Disequilibrium-Block-(SNPLDB))
+Step 1: [Construct SNPLDBs from genome-wide SNPs](SNP-Linkage-Disequilibrium-Block-(SNPLDB))
 
-2. [Compute eigenvectors of SNPLDB GSC matrix](Genetic-Similarity-Coefficient-(GSC))
+Step 2: [Compute eigenvectors of SNPLDB GSC matrix](Genetic-Similarity-Coefficient-(GSC))
 
-3. [Perform association analysis using multi-locus multi-allele model](Multi-Locus-Association-Analysis-(ASSOC))
+Step 3: [Perform association analysis using multi-locus multi-allele model](Multi-Locus-Association-Analysis-(ASSOC))
 
 ## Run
 
