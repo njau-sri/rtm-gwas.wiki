@@ -35,14 +35,6 @@ RTM-GWAS consists of four modules, and they were separated into different reposi
 
 - [rtm-gwas-gui](https://github.com/njau-sri/rtm-gwas-gui): the graphical user interface
 
-## The RTM-GWAS procedure
-
-Step 1: [Construct SNPLDBs from genome-wide SNPs](SNP-Linkage-Disequilibrium-Block-(SNPLDB))
-
-Step 2: [Compute eigenvectors of SNPLDB GSC matrix](Genetic-Similarity-Coefficient-(GSC))
-
-Step 3: [Perform association analysis using multi-locus multi-allele model](Multi-Locus-Association-Analysis-(ASSOC))
-
 ## Run
 
 RTM-GWAS runs both with graphical user interface (GUI) and command-line interface (CLI).
@@ -56,3 +48,11 @@ Ubuntu/Debian: `sudo apt install libqtgui4`
 Fedora/CentOS: `sudo yum install qt-x11`
 
 To launch CLI, execute each module binary `rtm-gwas-snpldb`, `rtm-gwas-gsc`, `rtm-gwas-assoc`, respectively.
+
+## The RTM-GWAS procedure
+
+Step 1: [Construct SNPLDBs from genome-wide SNPs](SNP-Linkage-Disequilibrium-Block-(SNPLDB))
+
+Step 2: [Compute eigenvectors of SNPLDB GSC matrix](Genetic-Similarity-Coefficient-(GSC))
+
+Step 3: [Perform association analysis using multi-locus multi-allele model](Multi-Locus-Association-Analysis-(ASSOC))
