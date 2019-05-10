@@ -23,9 +23,11 @@ _Application to Genetic Dissection of QTL-Environment Interaction (QEI)_
 
 ## Install
 
-RTM-GWAS runs on Linux, Windows, and macOS. The pre-built binaries can be downloaded from <https://github.com/njau-sri/rtm-gwas/releases>. Please check the [Installation Guide](https://github.com/njau-sri/rtm-gwas/wiki/Installation) for information about building RTM-GWAS from source.
+RTM-GWAS runs on Linux, Windows, and macOS. The pre-built binaries can be downloaded from <https://github.com/njau-sri/rtm-gwas/releases>.
 
-RTM-GWAS consists of four modules, and they were separated into different repositories. This repository contains only the building scripts.
+If the pre-built binaries are not preferred, please check the [Installation Guide](https://github.com/njau-sri/rtm-gwas/wiki/Installation) for information about building RTM-GWAS from source.
+
+RTM-GWAS consists of four modules which are separated into different repositories. This repository contains only the building scripts.
 
 - [rtm-gwas-snpldb](https://github.com/njau-sri/rtm-gwas-snpldb): the SNPLDB module for SNP linkage disequilibrium blocks construction
 
