@@ -12,23 +12,33 @@ https://github.com/njau-sri/rtm-gwas/tree/master/deps
 
 # Required compilers
 
-* GCC C++/Fortran, https://gcc.gnu.org/
+### C++ compiler
 
-* MinGW GCC, https://github.com/msys2/msys2/wiki
+A modern C++ compiler with C++11 support
 
-* Visual Studio Community 2017 (Only for MKL on Windows), https://visualstudio.microsoft.com/vs/
+* GCC, https://gcc.gnu.org/
+
+* LLVM, http://clang.llvm.org/
+
+* Visual Studio, https://visualstudio.microsoft.com/vs/
 
 # Required libraries
 
-* BLAS/LAPACK, http://www.netlib.org/lapack/
+### LAPACK
+
+* NETLIB LAPACK, http://www.netlib.org/lapack/
 
 * OpenBLAS, https://github.com/xianyi/OpenBLAS/
 
 * MKL, https://software.intel.com/en-us/mkl
 
-* Boost, http://www.boost.org/
+### Boost
 
-* Qt, http://www.qt.io/
+http://www.boost.org/
+
+### Qt
+
+http://www.qt.io/
 
 # Compile
 
