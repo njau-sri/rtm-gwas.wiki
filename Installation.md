@@ -38,27 +38,19 @@ http://www.qt.io/
 
 # Compile
 
-Please check hjbreg/blog#1
+Please check [hjbreg/blog#1](https://github.com/hjbreg/blog/issues/1) and [hjbreg/blog#2](https://github.com/hjbreg/blog/issues/2) for how to setup the compilation environment
 
-Please check building script files for detail
+Specify a valid target to compile
 
-https://github.com/njau-sri/rtm-gwas/blob/master/install-cross.sh
+    ./install.sh <target>
 
-https://github.com/njau-sri/rtm-gwas/blob/master/install-macos.sh
+Available targets are
 
-**Compile for 64-bit Linux**
+* `win32`, targetting 32-bit Windows
 
-    ./install-cross.sh glnx64
+* `win64`, targetting 64-bit Windows
 
-**Compile for 64-bit Windows**
+* `glnx64`, targetting 64-bit GNU/Linux
 
-    ./install-cross.sh win64
-
-**Compile for 32-bit Windows**
-
-    ./install-cross.sh win32
-
-**Compile for macOS**
-
-    ./install-macos.sh
+* `macos`, targetting 64-bit macOS
 
