@@ -50,7 +50,7 @@ Available targets are
 
 * `win64`, targetting 64-bit Windows
 
-* `glnx64`, targetting 64-bit GNU/Linux
+* `glnx64`, targetting 64-bit Linux
 
 * `macos`, targetting 64-bit macOS
 
