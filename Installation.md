@@ -4,7 +4,7 @@ https://github.com/njau-sri/rtm-gwas/releases
 
 To build RTM-GWAS from source, compilation environment must be set up correctly.
 
-CentOS 7 and macOS High Sierra are used to build RTM-GWAS.
+CentOS 7 and macOS Mojave are used to build RTM-GWAS.
 
 # Required compilers
 
