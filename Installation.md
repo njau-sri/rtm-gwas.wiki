@@ -6,10 +6,6 @@ To build RTM-GWAS from source, compilation environment must be set up correctly.
 
 CentOS 7 and macOS High Sierra are used to build RTM-GWAS.
 
-Details are available at:
-
-https://github.com/njau-sri/rtm-gwas/tree/master/deps
-
 # Required compilers
 
 ### C++ compiler
@@ -41,6 +37,8 @@ http://www.boost.org/
 http://www.qt.io/
 
 # Compile
+
+Please check hjbreg/blog#1
 
 Please check building script files for detail
 
