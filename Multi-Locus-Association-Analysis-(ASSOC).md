@@ -2,17 +2,14 @@
 
 ![ASSOC](images/assoc.png)
 
-| Label | Command |
-|-|-|
-| VCF | --vcf |
-| Phenotype | --pehno |
-| Covariate | --covar |
-| Significance level | --alpha |
-| Pre-selection threshold | --preselect |
-| Max. model R-square | --rsq |
-| Multiple testing correction | --mtc |
-| OpenMP multithreading | --openmp |
-| Genotype-enviroment interaction | --no-gxe |
+| Label | Command | | Label | Command |
+|-|-|-|-|-|
+| VCF | --vcf | | Significance level | --alpha | 
+| Phenotype | --pehno | | Pre-selection threshold | --preselect |
+| Covariate | --covar | | Max. model R-square | --rsq |
+| | | | Multiple testing correction | --mtc |
+| | | | OpenMP multithreading | --openmp |
+| | | | Genotype-enviroment interaction | --no-gxe |
 
 Please check the following for detail.
 
