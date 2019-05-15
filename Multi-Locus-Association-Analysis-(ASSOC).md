@@ -14,6 +14,8 @@
 | OpenMP multithreading | --openmp |
 | Genotype-enviroment interaction | --no-gxe |
 
+Please check the following for detail.
+
 ### Command Line Options
 
     usage: rtm-gwas-assoc [options]
