@@ -2,6 +2,18 @@
 
 ![ASSOC](images/assoc.png)
 
+| Label | Command |
+|-|-|
+| VCF | --vcf |
+| Phenotype | --pehno |
+| Covariate | --covar |
+| Significance level | --alpha |
+| Pre-selection threshold | --preselect |
+| Max. model R-square | --rsq |
+| Multiple testing correction | --mtc |
+| OpenMP multithreading | --openmp |
+| Genotype-enviroment interaction | --no-gxe |
+
 ### Command Line Options
 
     usage: rtm-gwas-assoc [options]
