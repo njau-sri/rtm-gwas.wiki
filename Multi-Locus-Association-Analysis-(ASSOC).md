@@ -16,7 +16,7 @@
 
 Please check the following for detail.
 
-### Command Line Options
+## Command Line Options
 
     usage: rtm-gwas-assoc [options]
 
