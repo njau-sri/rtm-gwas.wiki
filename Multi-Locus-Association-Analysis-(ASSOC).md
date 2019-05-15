@@ -1,4 +1,4 @@
-# Multi Locus Association Analysis (ASSOC)
+## Graphical User Interface
 
 ![ASSOC](images/assoc.png)
 
