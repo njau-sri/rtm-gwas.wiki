@@ -1,5 +1,7 @@
 # Multi Locus Association Analysis (ASSOC)
 
+![ASSOC](images/assoc.png)
+
 ### Command Line Options
 
     usage: rtm-gwas-assoc [options]
