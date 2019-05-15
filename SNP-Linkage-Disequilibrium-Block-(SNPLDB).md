@@ -1,5 +1,7 @@
 # SNP Linkage Disequilibrium Block (SNPLDB)
 
+![SNPLDB](images/snpldb.png)
+
 ### Command Line Options
 
     usage: rtm-gwas-snpldb [options]
