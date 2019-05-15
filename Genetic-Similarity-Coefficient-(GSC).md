@@ -1,5 +1,7 @@
 # Genetic Similarity Coefficient (GSC)
 
+![GSC](images/gsc.png)
+
 ### Command Line Options
 
     usage: rtm-gwas-gsc [options]
