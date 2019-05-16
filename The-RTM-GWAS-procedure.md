@@ -1,4 +1,4 @@
-## Step 1: [Construct SNPLDBs from genome-wide SNPs](SNP-Linkage-Disequilibrium-Block-(SNPLDB))
+## Step 1: Construct SNPLDBs from genome-wide SNPs
 
 ### Introduction
 
