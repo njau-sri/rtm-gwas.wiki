@@ -1,3 +1,5 @@
+The RTM-GWAS procedure basicly has three steps
+
 ## Step 1: Construct SNPLDBs from genome-wide SNPs
 
 ### Introduction
