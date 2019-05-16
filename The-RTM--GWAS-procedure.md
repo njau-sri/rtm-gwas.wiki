@@ -1,4 +1,4 @@
-The RTM-GWAS procedure basicly has three steps
+The RTM-GWAS procedure is characterized with the following key points: (1) SNPLDB genome markers with multiple alleles; (2) two-stage association analyses, i.e., association analysis under single-locus model for pre-selection of markers and stepwise regression analysis under multi-locus model for genome-wide QTL-allele detection, with total genetic contribution limited to the overall heritability value; (3) population structure correction using GSC matrix calculated from  ultiallelic markers; and (4) normal built-in experiment-wise significance criterion.
 
 ## Step 1: Construct SNPLDBs from genome-wide SNPs
 
