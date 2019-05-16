@@ -4,8 +4,6 @@ _RTM-GWAS_Tutorial_Data.zip_
 
 https://sourceforge.net/projects/rtm-gwas/files/tutorial/
 
-[![Download Tutorial Data](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/rtm-gwas/files/tutorial/)
-
 # Using Command-Line User Interface
 
 ### 1. Controlling the number of threads
