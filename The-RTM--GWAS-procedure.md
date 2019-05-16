@@ -2,7 +2,7 @@
 
 * SNPLDB genome markers with multiple alleles
 
-* two-stage association analyses, i.e., association analysis under single-locus model for pre-selection of markers and stepwise regression analysis under multi-locus model for genome-wide QTL-allele detection, with total genetic contribution limited to the overall heritability value
+* two-stage association analyses, i.e., association analysis under single-locus model for pre-selection of markers and stepwise regression analysis under multi-locus model for genome-wide QTL-allele detection, with total genetic contribution limited to the trait heritability
 
 * population structure correction using GSC matrix calculated from  ultiallelic markers
 
