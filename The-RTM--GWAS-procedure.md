@@ -2,8 +2,6 @@ The RTM-GWAS procedure basicly has three steps
 
 ## Step 1: Construct SNPLDBs from genome-wide SNPs
 
-### Introduction
-
 intro
 
 ### Graphical User Interface
@@ -32,7 +30,6 @@ intro
 rtm-gwas-snpldb --openmp --vcf snp.vcf --maxlen 100000 --maf 0.01
 ```
 
-
 ## Step 2: Compute eigenvectors of SNPLDB GSC matrix
 
 intro
@@ -56,9 +53,9 @@ intro
 rtm-gwas-gsc --openmp --vcf snpldb.vcf
 ```
 
-
-
 ## Step 3: Perform association analysis using multi-locus multi-allele model
+
+intro
 
 ### Graphical User Interface
 
