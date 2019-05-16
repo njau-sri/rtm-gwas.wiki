@@ -15,7 +15,7 @@ intro
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
 | | --out | output file prefix (only for command line) <br> default: **rtm-gwas-gsc.out** |
 
-### Command Line Example
+## Command Line Example
 
 ```shell
 rtm-gwas-gsc --openmp --vcf snpldb.vcf
