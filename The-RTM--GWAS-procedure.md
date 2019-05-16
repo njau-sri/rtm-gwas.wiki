@@ -1,4 +1,4 @@
-The RTM-GWAS procedure is characterized with the following key points:
+**The RTM-GWAS procedure is characterized with the following key points:**
 
 * SNPLDB genome markers with multiple alleles
 
@@ -8,7 +8,7 @@ The RTM-GWAS procedure is characterized with the following key points:
 
 * normal built-in experiment-wise significance criterion
 
-The computation consists of three steps:
+**The computation consists of three steps:**
 
 * Construct SNPLDBs from genome-wide SNPs
 
