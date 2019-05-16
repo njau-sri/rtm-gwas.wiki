@@ -1,15 +1,23 @@
-# Genetic Similarity Coefficient (GSC)
+# Introduction
+
+intro
+
+## Graphical User Interface
 
 ![GSC](images/gsc.png)
 
-### Command Line Options
+| Label | Command | Description |
+|-|-|-|
+| VCF | --vcf | SNP genotype data file in VCF format (.vcf) <br> **REQUIRED** |
+| GRM | --grm | specify the existing genetic relationship matrix file |
+||||
+| Number of eigenvectors | --top | specify the number of eigenvectors in output <br> default: **10** |
+| OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
+| | --out | output file prefix (only for command line) <br> default: **rtm-gwas-gsc.out** |
 
-    usage: rtm-gwas-gsc [options]
+### Command Line Example
 
-| Option | Description |
-|-|-|
-| --out | output file prefix <br> default: **rtm-gwas-gsc.out** |
-| --vcf | SNP genotype data file in VCF format (.vcf) <br> **REQUIRED** |
-| --top | specify the number of eigenvectors in output <br> default: **10** |
-| --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
-| --grm | specify the existing genetic relationship matrix file |
+```shell
+rtm-gwas-gsc --openmp --vcf snpldb.vcf
+```
+
