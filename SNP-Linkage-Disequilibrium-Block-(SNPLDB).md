@@ -1,8 +1,10 @@
 # Introduction
 
-![SNPLDB](images/snpldb.png)
+intro
 
 ## Graphical User Interface
+
+![SNPLDB](images/snpldb.png)
 
 | Label | Command | Description |
 |-|-|-|
