@@ -1,10 +1,8 @@
-# SNP Linkage Disequilibrium Block (SNPLDB)
+# Introduction
 
 ![SNPLDB](images/snpldb.png)
 
-### Command Line Options
-
-    usage: rtm-gwas-snpldb [options]
+## Graphical User Interface
 
 | Label | Command | Description |
 |-|-|-|
@@ -22,3 +20,8 @@
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
 | | --out | output file prefix <br> default: **rtm-gwas-snpldb.out** |
 
+## Command Line Example
+
+```shell
+rtm-gwas-snpldb --openmp --vcf snp.vcf --maxlen 100000 --maf 0.01
+```
