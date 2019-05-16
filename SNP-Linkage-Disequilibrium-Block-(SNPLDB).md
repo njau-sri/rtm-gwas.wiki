@@ -20,7 +20,7 @@ intro
 | Upper limit CI for strong recombination | --recomb | upper limit CI threshold for strong recombination <br> range: [0,100], default: **90** |
 | Min. fraction of informative strong LD | --inform | minimum fraction of informative strong LD <br> range: [0,1], default: **0.95** |
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
-| | --out | output file prefix <br> default: **rtm-gwas-snpldb.out** |
+| | --out | output file prefix (for command line) <br> default: **rtm-gwas-snpldb.out** |
 
 ## Command Line Example
 
