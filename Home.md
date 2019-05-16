@@ -63,7 +63,7 @@ On Linux, the Qt runtime library is required. If `rtm-was-gui` cannot be launche
 
 ### RTM-GWAS CLI
 
-Execute each module binary `rtm-gwas-snpldb`, `rtm-gwas-gsc`, `rtm-gwas-assoc`, respectively.
+First, open `Command Prompt` on Windows or `Terminal` on Linux/macOS, then execute each module binary `rtm-gwas-snpldb`, `rtm-gwas-gsc`, `rtm-gwas-assoc`, respectively.
 
 ## The RTM-GWAS procedure
 
