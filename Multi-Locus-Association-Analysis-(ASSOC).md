@@ -15,8 +15,6 @@ Please check the following for detail.
 
 ## Command Line Options
 
-    usage: rtm-gwas-assoc [options]
-
 | Option | Description |
 |-|-|
 | --out | output file prefix <br> default: **rtm-gwas-assoc.out** |
@@ -29,3 +27,8 @@ Please check the following for detail.
 | --no-gxe | ignore GxE interaction effect <br> modeled by default in multi-locus model |
 | --preselect | specify the threshold in pre-selection for markers <br> default: **0.05** |
 | --mtc | specify method for multiple testing correction (BON, FDR, HOLM) <br> normally not required for RTM-GWAS, default: **NONE** |
+
+### Command Line Example
+```
+rtm-gwas-assoc --openmp --vcf snpldb.vcf --pheno pheno.txt --covar gsc.evec --alpha 0.01
+```
