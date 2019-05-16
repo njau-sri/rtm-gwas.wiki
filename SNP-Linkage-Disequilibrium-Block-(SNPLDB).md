@@ -11,7 +11,7 @@ intro
 | VCF | --vcf | SNP genotype data file in VCF format (.vcf) <br> **REQUIRED** |
 | Gene | --gene | if gene region is considered as a genomic block, use this <br> option to specify gene coordinate information |
 | Block | --block | if genomic block is predefined, use this option to specify the <br> block information |
-| RILs | | --fam | if the population is RIL or NAM, use this option to specify the <br> sample sizes in RIL/NAM, n1,n2,n3,... |
+| RILs | --fam | if the population is RIL or NAM, use this option to specify the <br> sample sizes in RIL/NAM, n1,n2,n3,... |
 ||||
 | Min. minor haplotype frequency | --maf | specify the minimum minor haplotype frequency <br> default: **0.01** |
 | Max. length of blocks | --maxlen | specify maximum length of blocks <br> default: **100000** |
