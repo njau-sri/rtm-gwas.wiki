@@ -18,15 +18,7 @@ Please check the [building script](https://github.com/njau-sri/rtm-gwas/blob/mas
 
     ./install.sh <target>
 
-Available targets are
-
-* `win32`, targetting 32-bit Windows
-
-* `win64`, targetting 64-bit Windows
-
-* `glnx64`, targetting 64-bit Linux
-
-* `macos`, targetting 64-bit macOS
+In which the target is: `win32` for targetting 32-bit Windows; `win64` for targetting 64-bit Windows; `glnx64` for targetting 64-bit Linux; `macos` for targetting 64-bit macOS.
 
 ## Run
 
