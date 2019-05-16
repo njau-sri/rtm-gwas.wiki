@@ -6,19 +6,15 @@ https://sourceforge.net/projects/rtm-gwas/files/tutorial/
 
 ## Using Command-Line User Interface
 
-### 1. Controlling the number of threads
-
-    export OMP_NUM_THREADS=4
-
-### 2. Constructing SNPLDB marker
+### 1. Constructing SNPLDB marker
 
     rtm-gwas-snpldb --openmp --vcf snp.vcf
 
-### 3. Computing eigenvectors of GSC matrix
+### 2. Computing eigenvectors of GSC matrix
 
     rtm-gwas-gsc --vcf rtm-gwas-snpldb.out.vcf
 
-### 4. Performing association analysis
+### 3. Performing association analysis
 
     rtm-gwas-assoc --openmp --vcf rtm-gwas-snpldb.out.vcf --pheno pheno.txt --covar rtm-gwas-gsc.out.evec
 
