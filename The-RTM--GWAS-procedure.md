@@ -10,6 +10,12 @@ The RTM-GWAS procedure is characterized with the following key points:
 
 The computation consists of three steps:
 
+* Construct SNPLDBs from genome-wide SNPs
+
+* Compute eigenvectors of SNPLDB GSC matrix
+
+* Perform association analysis using multi-locus multi-allele model
+
 ## Step 1: Construct SNPLDBs from genome-wide SNPs
 
 intro
