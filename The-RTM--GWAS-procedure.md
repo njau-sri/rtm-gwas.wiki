@@ -8,6 +8,8 @@ The RTM-GWAS procedure is characterized with the following key points:
 
 * normal built-in experiment-wise significance criterion
 
+The computation consists of three steps:
+
 ## Step 1: Construct SNPLDBs from genome-wide SNPs
 
 intro
