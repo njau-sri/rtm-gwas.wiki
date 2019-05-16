@@ -12,7 +12,7 @@ To build RTM-GWAS from source, a modern C++ compiler with C++11 support is requi
 
 * [rtm-gwas-gui](https://github.com/njau-sri/rtm-gwas-gui): the graphical user interface module (GUI)
 
-[LAPACK](http://www.netlib.org/lapack/) and [Boost](https://www.boost.org/) are required to built SNPLDB, GSC and ASSOC modules, and Qt is required to build GUI module.
+[LAPACK](http://www.netlib.org/lapack/) and [Boost](https://www.boost.org/) are required to built SNPLDB, GSC and ASSOC modules, and [Qt](https://www.qt.io/) is required to build GUI module.
 
 Specify a valid target to compile
 
