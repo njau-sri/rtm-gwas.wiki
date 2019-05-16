@@ -2,17 +2,31 @@
 
 RTM-GWAS runs on Linux, Windows, and macOS. The pre-built binaries can be downloaded from <https://github.com/njau-sri/rtm-gwas/releases>.
 
-If the pre-built binaries are not preferred, please check the [Installation Guide](https://github.com/njau-sri/rtm-gwas/wiki/Installation) for information about building RTM-GWAS from source.
+To build RTM-GWAS from source, a modern C++ compiler with C++11 support is required. RTM-GWAS consists of four modules which are separated into different repositories.
 
-RTM-GWAS consists of four modules which are separated into different repositories. This repository contains only the building scripts.
+* [rtm-gwas-snpldb](https://github.com/njau-sri/rtm-gwas-snpldb): the SNP linkage disequilibrium block module (SNPLDB)
 
-- [rtm-gwas-snpldb](https://github.com/njau-sri/rtm-gwas-snpldb): the SNPLDB module for SNP linkage disequilibrium blocks construction
+* [rtm-gwas-gsc](https://github.com/njau-sri/rtm-gwas-gsc): the genetic similarity coefficient (GSC) module for computing the GSC matrix and its eigenvectors based on genome-wide molecular markers
 
-- [rtm-gwas-gsc](https://github.com/njau-sri/rtm-gwas-gsc): the genetic similarity coefficient (GSC) module for computing the GSC matrix and its eigenvectors based on genome-wide SNPLDBs
+* [rtm-gwas-assoc](https://github.com/njau-sri/rtm-gwas-assoc): the association analysis module (ASSOC) for association test using restricted two-stage multi-locus multi-allele model
 
-- [rtm-gwas-assoc](https://github.com/njau-sri/rtm-gwas-assoc): the association analysis module for association test using restricted two-stage multi-locus multi-allele model
+* [rtm-gwas-gui](https://github.com/njau-sri/rtm-gwas-gui): the graphical user interface module (GUI)
 
-- [rtm-gwas-gui](https://github.com/njau-sri/rtm-gwas-gui): the graphical user interface
+[LAPACK](http://www.netlib.org/lapack/) and [Boost](https://www.boost.org/) are required to built SNPLDB, GSC and ASSOC modules, and Qt is required to build GUI module.
+
+Specify a valid target to compile
+
+    ./install.sh <target>
+
+Available targets are
+
+* `win32`, targetting 32-bit Windows
+
+* `win64`, targetting 64-bit Windows
+
+* `glnx64`, targetting 64-bit Linux
+
+* `macos`, targetting 64-bit macOS
 
 ## Run
 
