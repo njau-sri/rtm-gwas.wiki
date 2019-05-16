@@ -1,10 +1,10 @@
-# Download Tutorial Data
+## Download Tutorial Data
 
 _RTM-GWAS_Tutorial_Data.zip_
 
 https://sourceforge.net/projects/rtm-gwas/files/tutorial/
 
-# Using Command-Line User Interface
+## Using Command-Line User Interface
 
 ### 1. Controlling the number of threads
 
@@ -22,7 +22,7 @@ https://sourceforge.net/projects/rtm-gwas/files/tutorial/
 
     rtm-gwas-assoc --openmp --vcf rtm-gwas-snpldb.out.vcf --pheno pheno.txt --covar rtm-gwas-gsc.out.evec
 
-# Using Graphical User Interface
+## Using Graphical User Interface
 
 Launch `rtm-gwas-gui`
 
