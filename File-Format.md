@@ -1,6 +1,6 @@
 # Genotype
 
-Genotype data must be in the [Variant Call Format (VCF)](https://samtools.github.io/hts-specs/) file.
+Genotype data must be in the [Variant Call Format (VCF)](https://samtools.github.io/hts-specs/) format.
 
 Note: conversion between genotype formats can be done with gconv (https://github.com/njau-sri/gconv).
 
