@@ -18,7 +18,7 @@ Please check the building script [install.sh](https://github.com/njau-sri/rtm-gw
 
     ./install.sh <target>
 
-In which the target is: `win32` for targetting 32-bit Windows; `win64` for targetting 64-bit Windows; `glnx64` for targetting 64-bit Linux and `macos` for targetting 64-bit macOS.
+In which the target is: `win32` for targetting 32-bit Windows; `win64` for targetting 64-bit Windows; `glnx64` for targetting 64-bit GNU/Linux and `macos` for targetting 64-bit macOS.
 
 ## Run
 
