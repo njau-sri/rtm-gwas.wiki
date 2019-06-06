@@ -30,7 +30,7 @@ Execute the GUI program `rtm-was-gui`.
 
 ![RTM-GWAS-GUI](images/main.png)
 
-On Linux, the Qt runtime library is required. If `rtm-was-gui` cannot be launched, it means that the Qt runtime have not been installed. Then you need to install the library from the system terminal, for example
+On Linux, the Qt runtime library is required. If `rtm-was-gui` cannot be launched, it means that the Qt runtime have not been installed. Then you need to install the library from the system terminal. For example,
 
 **Version 2019.2 and later**
 
