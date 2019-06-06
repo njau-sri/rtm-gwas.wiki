@@ -35,11 +35,11 @@ The predefined block file contains three columns, while each row defines a genom
 
 NOTE: overlapping block is not allowed!
 
-| chr1 | 284861 | 284867 |
+| 1 | 284861 | 284867 |
 |-|-|-|
-| chr1 | 510168 | 510203 |
-| chr2 | 157842 | 158440 |
-| chr2 | 273228 | 274160 |
+| 1 | 510168 | 510203 |
+| 2 | 157842 | 158440 |
+| 2 | 273228 | 274160 |
 
 # Gene coordinate file
 
