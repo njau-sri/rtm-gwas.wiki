@@ -19,7 +19,7 @@ The phenotype data file is a white-space (SPACE/TAB) delimited file. The first r
 
 The covariate data file uses exactly the same format as phenotype data.
 
-# Genetic relationship matrix
+# Genetic relationship matrix (GRM)
 
 Genetic relationship matrix is a N\*N symmetric matrix and stored in N\*(N+1) table format, where the first column contains individual labels. Missing data is not allowed.
 
