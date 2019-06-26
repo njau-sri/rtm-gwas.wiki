@@ -86,7 +86,7 @@ intro
 | Significance level | --alpha | significance level for association test <br> default: **0.05** |
 | Pre-selection threshold | --preselect | specify the threshold in pre-selection for markers <br> default: **0.05** |
 | Max. model R-square | --rsq | specify the maximum model r-square for multi-locus model <br> default: **0.95** |
-| Multiple testing correction | --mtc | specify method for multiple testing correction (BON, FDR, HOLM) <br> normally not required for RTM-GWAS, default: **NONE** |
+| Multiple testing correction | --mtc | specify method for multiple testing correction (BON, FDR) <br> normally not required for RTM-GWAS, default: **NONE** |
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
 | Genotype-enviroment interaction | --no-gxe | ignore GxE interaction effect <br> modeled by default in multi-locus model |
 | | --out | output file prefix (for command line) <br> default: **assoc.out** |
