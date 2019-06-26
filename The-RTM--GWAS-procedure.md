@@ -38,7 +38,7 @@ intro
 | Upper limit CI for strong recombination | --recomb | upper limit CI threshold for strong recombination <br> range: [0,100], default: **90** |
 | Min. fraction of informative strong LD | --inform | minimum fraction of informative strong LD <br> range: [0,1], default: **0.95** |
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
-| | --out | output file prefix (for command line) <br> default: **rtm-gwas-snpldb.out** |
+| | --out | output file prefix (for command line) <br> default: **snpldb.out** |
 
 ### Command Line Example
 
@@ -61,7 +61,7 @@ intro
 ||||
 | Number of eigenvectors | --top | specify the number of eigenvectors in output <br> default: **10** |
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to control the number of threads |
-| | --out | output file prefix (only for command line) <br> default: **rtm-gwas-gsc.out** |
+| | --out | output file prefix (only for command line) <br> default: **gsc.out** |
 
 ### Command Line Example
 
@@ -89,7 +89,7 @@ intro
 | Multiple testing correction | --mtc | specify method for multiple testing correction (BON, FDR, HOLM) <br> normally not required for RTM-GWAS, default: **NONE** |
 | OpenMP multithreading | --openmp | enable OpenMP multithreading, use OMP_NUM_THREADS to <br> control the number of threads |
 | Genotype-enviroment interaction | --no-gxe | ignore GxE interaction effect <br> modeled by default in multi-locus model |
-| | --out | output file prefix (for command line) <br> default: **rtm-gwas-assoc.out** |
+| | --out | output file prefix (for command line) <br> default: **assoc.out** |
 
 ### Command Line Example
 
