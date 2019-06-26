@@ -22,7 +22,7 @@ intro
 
 ### Graphical User Interface
 
-![SNPLDB](img/snpldb.png)
+![snpldb.png](img/snpldb.png)
 
 | Label | Command | Description |
 |-|-|-|
@@ -52,7 +52,7 @@ intro
 
 ### Graphical User Interface
 
-![GSC](img/gsc.png)
+![gsc.png](img/gsc.png)
 
 | Label | Command | Description |
 |-|-|-|
@@ -75,7 +75,7 @@ intro
 
 ### Graphical User Interface
 
-![ASSOC](img/assoc.png)
+![assoc.png](img/assoc.png)
 
 | Label | Command | Description |
 |-|-|-|
