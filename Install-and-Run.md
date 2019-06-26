@@ -28,7 +28,7 @@ RTM-GWAS runs both with graphical user interface (GUI) and command-line interfac
 
 Execute the GUI program `rtm-was-gui`.
 
-![RTM-GWAS-GUI](img/main.png)
+![rtm-gwas-gui.png](img/main.png)
 
 On Linux, the Qt runtime library is required. If `rtm-was-gui` cannot be launched, it means that the Qt runtime have not been installed. Then you need to install the library from the system terminal. For example,
 
