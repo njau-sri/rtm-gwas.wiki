@@ -43,7 +43,7 @@ NOTE: overlapping block is not allowed!
 
 # Gene coordinate file
 
-SNPLDB may be constructed based on gene coordinates, each row contains gene name, chromosome, start and stop position.
+SNPLDB may be constructed based on gene coordinates (unpublished), each row contains gene name, chromosome, start and stop position.
 
 NOTE: overlapping gene is not allowed!
 
