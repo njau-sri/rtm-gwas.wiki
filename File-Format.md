@@ -17,6 +17,17 @@ The phenotype data file is a white-space (SPACE/TAB) delimited file. The first r
 
 Phenotype data from multiple environments and replicates is also supported, and columns representing the environment and replication should be named as `_ENV_` and `_BLK_`.
 
+| Indiv | `_ENV_` | `_BLK_` | T1 | T2 |
+|-|-|-|-|-|
+| N1 | 19 | 1 | 28.8 | 25.9 |
+| N1 | 19 | 2 | 28.8 | 25.9 |
+| N1 | 20 | 1 | 28.8 | 25.9 |
+| N1 | 20 | 2 | 28.8 | 25.9 |
+| N2 | 19 | 1 | 28.8 | 25.9 |
+| N2 | 19 | 2 | 28.8 | 25.9 |
+| N2 | 20 | 1 | 28.8 | 25.9 |
+| N2 | 20 | 2 | 28.8 | 25.9 |
+
 # Covariate
 
 The covariate data file uses exactly the same format as phenotype data.
