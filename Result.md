@@ -74,6 +74,8 @@ Model effect estimates (including allele effect).
 
 P-value of each marker at the forward selection and backward elimination procedure for QTL detection. This p-value is different from the final multi-QTL model in .aov1 and .aov3. When genotype-by-environment effect is considered, this p-value is from statistical hypothesis testing for the model (QTL + QTLxEnv.).
 
+NOTE: as the total genetic contribution of detected loci is limited by specifying the option `Max. model R-square (--rsq)`, the resulting p-value of a non-QTL marker may be less than significance level.
+
 | Locus | Chromosome | Position | ft |
 |-|-|-|-|
 | ... |
