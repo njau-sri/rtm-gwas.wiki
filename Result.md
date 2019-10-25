@@ -1,4 +1,4 @@
-# RTM-GWAS-SNPLDB
+## RTM-GWAS-SNPLDB
 
 * **(.vcf) The SNPLDB genotype data file in VCF format**
 
@@ -6,7 +6,7 @@
 
 * **(.allele) The haplotype code for each marker**
 
-# RTM-GWAS-GSC
+## RTM-GWAS-GSC
 
 * **(.mat) The symmetric genetic similarity coefficient (GSC) matrix**
 
@@ -14,7 +14,7 @@
 
 * **(.evec) The eigenvectors of the GSC matrix**
 
-# RTM-GWAS-ASSOC
+## RTM-GWAS-ASSOC
 
 * **(.loc) A list of detected loci (marker names) for each trait**
 
