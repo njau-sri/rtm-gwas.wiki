@@ -1,18 +1,18 @@
 # RTM-GWAS-SNPLDB
 
-`.vcf` The SNPLDB genotype data file in VCF format
+* **(.vcf) The SNPLDB genotype data file in VCF format**
 
-`.block` The estimated genomic block information
+* **(.block) The estimated genomic block information**
 
-`.allele` The haplotype code for each marker
+* **(.allele) The haplotype code for each marker**
 
 # RTM-GWAS-GSC
 
-`.mat` The symmetric genetic similarity coefficient (GSC) matrix
+* **(.mat) The symmetric genetic similarity coefficient (GSC) matrix**
 
-`.eval` The engenvalues of the GSC matrix
+* **(.eval) The engenvalues of the GSC matrix**
 
-`.evec` The eigenvectors of the GSC matrix
+* **(.evec) The eigenvectors of the GSC matrix**
 
 # RTM-GWAS-ASSOC
 
@@ -61,6 +61,7 @@ This p-value is different from the final multi-QTL model in .aov1 and .aov3. Whe
 
 NOTE: as the total genetic contribution of detected loci is limited by specifying the option `Max. model R-square (--rsq)`, the resulting p-value of a non-QTL marker may be less than significance level.
 
-| Locus | Chromosome | Position | ft |
+| | | | |
 |-|-|-|-|
+| Locus | Chromosome | Position | ft |
 | ... |
