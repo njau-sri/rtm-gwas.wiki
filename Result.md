@@ -35,9 +35,11 @@
 | Source | DF | SS | MS | F | p |
 | ... |
 
-**R2 calculation**
+Calculate phenotypic variation explained (PVE, R^2)
 
-R2_i = SSQ_i / SST
+R^2_i = SSQ_i / SST
+
+where
 
 SST = SSQ_1 + SSQ_2 + ... + SSQ_n + SSE
 
