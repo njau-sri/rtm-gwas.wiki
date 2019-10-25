@@ -72,7 +72,7 @@ Model effect estimates (including allele effect).
 
 ### .pval
 
-p-value of each marker at the forward selection procedure.
+P-value of each marker at the forward selection and backward elimination procedure for QTL detection. This p-value is different from the final multi-QTL model in .aov1 and .aov3. When genotype-by-environment effect is considered, this p-value is from statistical hypothesis testing for the model (QTL + QTLxEnv.).
 
 | Locus | Chromosome | Position | ft |
 |-|-|-|-|
