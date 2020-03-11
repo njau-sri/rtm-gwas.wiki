@@ -27,7 +27,7 @@ intro
 | Label | Command | Description |
 |-|-|-|
 | VCF | --vcf | SNP genotype data file in VCF format (.vcf) <br> **REQUIRED** |
-| Gene | --gene | if gene region is considered as a genomic block, use this option to specify gene coordinate information |
+| Gene | --gene | **[experimental]** if gene region is considered as a genomic block, use this option to specify gene coordinate information |
 | Block | --block | if genomic block is predefined, use this option to specify the block information |
 | RILs | --fam | if the population is RIL or NAM, use this option to specify the sample sizes in RIL/NAM, n1,n2,n3,... |
 ||||
