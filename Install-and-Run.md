@@ -16,6 +16,18 @@ To build RTM-GWAS from source, a modern C and C++ compiler with C11 and C++11 su
 
 Please check the building script [build.sh](https://github.com/njau-sri/rtm-gwas/blob/master/build.sh) and [compiling environment guide](https://github.com/njau-sri/rtm-gwas/blob/master/env.md) in this repository for more details.
 
+First, download the source
+
+    git clone https://github.com/njau-sri/rtm-gwas.git
+    cd rtm-gwas
+
+or [rtm-gwas-master.zip](https://github.com/njau-sri/rtm-gwas/archive/master.zip)
+
+    unzip rtm-gwas-master.zip
+    cd rtm-gwas-master
+
+Then type in terminal
+
     ./build.sh
 
 ## Run
