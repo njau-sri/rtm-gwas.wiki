@@ -30,6 +30,8 @@ Then type in terminal
 
     ./build.sh
 
+On successful, built binaries will be in folder `bin`.
+
 ## Run
 
 RTM-GWAS runs both with graphical user interface (GUI) and command-line interface (CLI).
